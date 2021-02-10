@@ -1,15 +1,42 @@
 # Project components
 
-Most project components are organised in their own module
+**Most project components are organised in their own module**
 - Recordmanagement
 - Filemanagement
 - Collab
 
-Other modules:
+**Other modules**:
+- app
 - core
 - shared
+- CustomMaterial
+
+**Not a module**: 
+- usermanagement
+- statistics
+
+both of these are integrated into core.
+
+# Modules
+
+## App module
+The basic entry module. This only works as base module and has no own components. 
+Authorisation and authentication is handled here. 
 
 ## Core module
-This is the first module
+This is the core module which is like the name implies core to the application. This if loaded first, other modules are lazy-loaded (only loaded after core download is finished) but also preloaded (after core is completely downloaded).
+(More)[]
+
+## Recordmanagement module
+
+## Filemanagement module
+
+## 
+
+## Shared
+Used for sharing components which are used in the other modules.
+
+## CustomMaterial module
+Bundles all needed material components.
 
 
