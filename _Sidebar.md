@@ -1,5 +1,6 @@
-[#general Information](https://github.com/jehob/law-orga-frontend/wiki/Project-components-and-modules)
+# Start here
+[general Information](https://github.com/jehob/law-orga-frontend/wiki/General-Information)
 
-### components
+## components
 
-[1](https://github.com/jehob/law-orga-frontend/wiki/Project-components-and-modules)
+[project components and modules](https://github.com/jehob/law-orga-frontend/wiki/Project-components-and-modules)
