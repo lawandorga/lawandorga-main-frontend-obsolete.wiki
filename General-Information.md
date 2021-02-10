@@ -15,6 +15,8 @@ Most project components are ordered in modules. Modules are the angular way of o
 
 For each module we have a corresponding sandbox service. Services are initialised in the beginning and are singletons. Everything which is done to the data side and business logic is combined here, or at least is called from here. If a component needs something from a module only the sandbox service has to be integrated and every method can be accessed.
 
+The core module is loaded first, all other modules are lazily loaded.
+
 You can find more on the concrete modules implemented [here](https://github.com/jehob/law-orga-frontend/wiki/Project-components-and-modules).
 
 ## Store
