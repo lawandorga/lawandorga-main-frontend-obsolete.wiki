@@ -13,7 +13,7 @@ We use [Material Design](https://material.io/design) and more specifically we us
 ## Modules
 Most project components are ordered in modules. Modules are the angular way of organising big chunks of code which belong together. 
 For each module we have a corresponding sandbox service. Services are initialised in the beginning and are singletons. Everything which is done to the data side and business logic is combined here, or at least is called from here. If a component needs something from a module, only the sandbox service has to be integrated and every method can be accessed.
-You can find more on the concrete modules implemented [here]().
+You can find more on the concrete modules implemented [here](https://github.com/jehob/law-orga-frontend/wiki/Project-components-and-modules).
 
 ## Store
 We use [ngrx](https://ngrx.io/). Recently the design was slightly shifted to only use the store when it's really needed. But still most of the modules and components use the store quite heavily.
